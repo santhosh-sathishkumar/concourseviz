@@ -1,0 +1,23 @@
+resources:
+  - name: src
+    type: git
+    source:
+      uri: https://github.com/example/project.git
+
+  - name: never-used
+    type: s3
+    source:
+      bucket: artifacts
+
+jobs:
+  - name: compile
+    plan:
+      - get: src
+        passed: [a, b, c, d]
+      - task: compile
+
+  - name: package
+    plan:
+      - get: src
+      - task: package
+

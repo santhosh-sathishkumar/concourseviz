@@ -1,0 +1,34 @@
+resources:
+  - name: app-repo
+    type: git
+    source:
+      uri: https://github.com/example/app-repo.git
+      branch: main
+
+  - name: app-image
+    type: registry-image
+    source:
+      repository: example/app
+
+jobs:
+  - name: build
+    plan:
+      - get: app-repo
+        trigger: true
+      - task: unit-tests
+        file: app-repo/ci/tasks/unit.yml
+        timeout: 15m
+        attempts: 2
+      - put: app-image
+
+  - name: deploy
+    serial: true
+    plan:
+      - get: app-image
+        passed: [build]
+        trigger: true
+      - task: deploy-staging
+        file: app-repo/ci/tasks/deploy.yml
+        timeout: 10m
+        attempts: 2
+

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="166" viewBox="0 0 1040 166">
+  <defs>
+    <style>
+      .bg { fill: #253649; }
+      .job { fill: #42c676; stroke: #42c676; stroke-width: 1; rx: 6; }
+      .resource { fill: #112436; stroke: #1f3245; stroke-width: 1; rx: 6; }
+      .jobText { font-family: Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #eef8ee; }
+      .resourceText { font-family: Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #f1f4f7; }
+      .edgeGet { stroke: #6f8398; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .edgePut { stroke: #58d48a; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .edgeDashed { stroke-dasharray: 8 8; }
+    </style>
+    <marker id="arrowGet" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 z" fill="#6f8398" />
+    </marker>
+    <marker id="arrowPut" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 z" fill="#58d48a" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1040" height="166" />
+  <path class="edgePut" d="M 440 82 C 480 82, 520 82, 560 82" marker-end="url(#arrowPut)" />
+  <path class="edgeGet" d="M 700 82 C 740 82, 780 82, 820 82" marker-end="url(#arrowGet)" />
+  <path class="edgeGet" d="M 180 82 C 220 82, 260 82, 300 82" marker-end="url(#arrowGet)" />
+  <rect class="resource" x="40" y="58" width="140" height="48" />
+  <text class="resourceText" x="54" y="87">app-repo</text>
+  <rect class="job" x="300" y="58" width="140" height="48" />
+  <text class="jobText" x="314" y="87">build</text>
+  <rect class="resource" x="560" y="58" width="140" height="48" />
+  <text class="resourceText" x="574" y="87">app-image</text>
+  <rect class="job" x="820" y="58" width="140" height="48" />
+  <text class="jobText" x="834" y="87">deploy</text>
+</svg>

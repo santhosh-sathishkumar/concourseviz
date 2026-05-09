@@ -1,0 +1,33 @@
+## Build artifacts
+bin/
+dist/
+
+## Go outputs
+*.out
+*.test
+coverage.out
+cover.out
+*.prof
+
+## Generated diagram exports
+*.mmd
+
+## OS files
+.DS_Store
+
+## Editor/IDE files
+.idea/
+.vscode/
+
+## Local env/temp files
+.env
+.env.*
+*.tmp
+tmp/
+
+## Local-only docs
+docs/github-publish.md
+
+
+
+
