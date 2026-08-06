@@ -39,6 +39,14 @@ go test ./...
 go build ./cmd/concourseviz
 ```
 
+To install the binary onto your `PATH`:
+
+```bash
+go install ./cmd/concourseviz
+```
+
+The repository includes a `go.work` file so builds stay scoped to this module even when the repo is cloned inside a larger Go workspace.
+
 Run commands:
 
 ```bash

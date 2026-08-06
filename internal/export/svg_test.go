@@ -49,4 +49,3 @@ func TestSVG_EmptyGraph(t *testing.T) {
 		t.Fatalf("empty graph svg should contain fallback text, got: %s", got)
 	}
 }
-

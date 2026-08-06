@@ -97,4 +97,3 @@ func Format(issues []Issue) string {
 	_, _ = fmt.Fprintf(&b, "\n%d issue(s) found.\n", len(issues))
 	return b.String()
 }
-

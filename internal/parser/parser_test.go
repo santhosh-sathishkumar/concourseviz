@@ -51,4 +51,3 @@ func TestParseFile_Missing(t *testing.T) {
 		t.Fatal("expected error for missing file")
 	}
 }
-

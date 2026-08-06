@@ -29,4 +29,3 @@ func ParseFile(path string) (models.Pipeline, error) {
 
 	return p, nil
 }
-

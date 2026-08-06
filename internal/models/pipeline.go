@@ -18,4 +18,3 @@ type Job struct {
 	SerialGroups []string         `yaml:"serial_groups"`
 	Plan         []map[string]any `yaml:"plan"`
 }
-

@@ -28,6 +28,8 @@ tmp/
 ## Local-only docs
 docs/github-publish.md
 
+## Compiled binary
+/concourseviz
 
-
-
+## Local Go workspace files
+go.work.sum

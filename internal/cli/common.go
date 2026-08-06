@@ -13,4 +13,3 @@ func load(path string) (models.Pipeline, *graph.Graph, error) {
 	}
 	return p, graph.Build(p), nil
 }
-

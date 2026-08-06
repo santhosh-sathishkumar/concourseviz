@@ -68,4 +68,3 @@ func initConfigAndLogging() error {
 
 	return nil
 }
-

@@ -25,4 +25,3 @@ func newStatsCmd() *cobra.Command {
 		},
 	}
 }
-

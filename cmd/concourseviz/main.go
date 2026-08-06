@@ -5,4 +5,3 @@ import "concourseviz/internal/cli"
 func main() {
 	cli.Execute()
 }
-

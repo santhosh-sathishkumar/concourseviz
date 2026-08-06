@@ -39,4 +39,3 @@ func TestRun(t *testing.T) {
 		t.Fatalf("formatted output missing expected rule: %s", out)
 	}
 }
-

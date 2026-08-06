@@ -37,4 +37,3 @@ func TestBuildDeduplicatesEdges(t *testing.T) {
 		t.Fatalf("produces = %v, want [repo]", produces)
 	}
 }
-

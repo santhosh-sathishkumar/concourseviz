@@ -208,4 +208,3 @@ func sorted(in map[string]struct{}) []string {
 	sort.Strings(out)
 	return out
 }
-
