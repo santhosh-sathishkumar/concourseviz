@@ -33,15 +33,22 @@ Example:
 
 ## Install and run
 
+A `Makefile` wraps the common workflows — run `make` (or `make help`) to list all targets:
+
+```bash
+make build     # build bin/concourseviz
+make test      # run the test suite
+make lint      # gofmt check + go vet + golangci-lint (if installed)
+make verify    # full pre-commit gate: lint, test, build
+make install   # install the binary onto GOPATH/bin
+```
+
+Or use the Go toolchain directly:
+
 ```bash
 go mod tidy
 go test ./...
 go build ./cmd/concourseviz
-```
-
-To install the binary onto your `PATH`:
-
-```bash
 go install ./cmd/concourseviz
 ```
 
